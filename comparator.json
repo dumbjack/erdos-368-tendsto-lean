@@ -4,5 +4,10 @@
   "theorem_names": [
     "Erdos368.erdos_368.variants.tendsto"
   ],
-  "enable_nanoda": false
+  "enable_nanoda": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
 }
